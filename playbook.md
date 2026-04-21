@@ -150,3 +150,45 @@ I believe this approach is resource-intensive and too slow for early-stage teams
 
 ---
 
+# My Original Idea
+
+## Sales-to-Agent Feedback Loop (S2A)
+
+**Concept:**  
+Use internal sales call data as the primary source for content.
+
+**How it works:**
+- Extract questions and objections from sales calls  
+- Convert into structured Q&A content  
+- Publish as AI-readable documentation  
+
+**Why it could work:**  
+I believe this creates highly accurate, high-intent content that AI systems are more likely to cite.
+
+---
+
+# Limitations of This Playbook
+
+**Dependence on AI behavior**  
+This strategy relies on how AI systems select sources, which is still evolving.
+
+**Limited visibility into AI training**  
+We do not know how frequently AI updates its data.
+
+**Resource intensity**  
+In practice, smaller teams may struggle to execute all parts of this system.
+
+---
+
+# Whose Advice I Would Not Prioritize
+
+## Koray Tuğberk GÜBÜR
+
+I would not recommend following him as a primary guide for early-stage teams.
+
+**Reason:**
+- Overly complex methodology  
+- Difficult to execute without large teams  
+- Slower to produce business results  
+
+I believe other approaches (e.g., Eli Schwartz, Aleyda Solis) are more practical for B2B SaaS.
