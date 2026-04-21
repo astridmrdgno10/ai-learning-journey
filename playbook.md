@@ -86,3 +86,67 @@ Avoid wasting resources.
 In my view, speed of iteration is a competitive advantage in AI-driven SEO.
 
 ---
+
+# Where Experts Disagree
+
+## 1. Build vs Buy (Custom vs SaaS Tools)
+
+**Gael Breton:**  
+Build custom workflows for full control (source: [Gael Breton], [https://www.linkedin.com/posts/gael-breton_youre-paying-99mo-for-software-you-cant-activity-7450448919018397696-UOPz from 16.04.2026]).
+
+**Nick Eubanks:**  
+Leverage existing platforms and infrastructure for scale (source: [Nick Eubanks], [https://youtu.be/QscD4VCWUoY from 26.11.2025]).
+
+**My decision:**  
+I tend to side with Gael Breton. In my experience, using the same tools as competitors often leads to similar outputs.
+
+---
+
+## 2. Topical Authority vs Brand-First SEO
+
+**Koray Tuğberk GÜBÜR:**  
+Build massive semantic content clusters (source: [Koray Tuğberk GÜBÜR], [https://youtu.be/FAJonNdKqw0 from 17.04.2025]).
+
+**Aleyda Solis:**  
+Prioritize brand trust and product quality (source: [Aleyda Solis], [https://www.linkedin.com/posts/aleyda_remember-how-in-seo-we-say-theres-only-activity-7445061193758568448-XlsU from 01.04.2024]).
+
+**My decision:**  
+I lean toward Aleyda Solis’s perspective. In practice, strong brand trust outweighs purely technical SEO.
+
+---
+
+## 3. AI Scale vs Human Quality
+
+**Matt Diggity:**  
+Scale content if it performs (source: [Matt Diggity], [https://www.linkedin.com/posts/mattdiggityseo_most-people-think-you-need-a-massive-seo-activity-7449350719318671360-WRsv from 14.04.2026]).
+
+**Lily Ray:**  
+Prioritize original research and human oversight (source: [Lily Ray], [https://youtu.be/-pUMNtq8Bp0 from 25.03.2026]).
+
+**My decision:**  
+I take a hybrid approach, but lean toward Lily Ray.
+
+---
+
+# What I Rejected (and Why)
+
+## 1. High-Emotion Headlines (Sam Parr)
+
+**Idea:**  
+Use emotional triggers for virality (source: [Sam Parr], [https://youtu.be/knhs0ioBJfE from 08.10.2022]).
+
+**Why I rejected it:**  
+In my view, this approach works for B2C but risks damaging trust in B2B SaaS. I believe B2B buyers prioritize clarity and credibility.
+
+---
+
+## 2. Pure Topical Mapping at Scale (Koray Tuğberk GÜBÜR)
+
+**Idea:**  
+Build massive semantic content networks (source: [Koray Tuğberk GÜBÜR], [https://youtu.be/FAJonNdKqw0 from 17.04.2025]).
+
+**Why I rejected it:**  
+I believe this approach is resource-intensive and too slow for early-stage teams.
+
+---
+
